@@ -6,9 +6,9 @@
  * - Recitations (EveryAyah): cached the first time they are played (or prepared on demand),
  *   and served with HTTP range support so that <audio> works offline, Safari included.
  */
-const VERSION = 'b91c791b93';
+const VERSION = 'fc9d125c52';
 const BASE = '/al-bayan/'; // '/' or '/al-bayan/' when served from a sub-folder
-const PRECACHE = ["/al-bayan/","/al-bayan/index.html","/al-bayan/manifest.webmanifest","/al-bayan/icon.svg","/al-bayan/icon-192.png","/al-bayan/icon-512.png","/al-bayan/icon-maskable-512.png","/al-bayan/apple-touch-icon.png","/al-bayan/assets/index-DwBydRz0.css","/al-bayan/assets/index-Dl42yUjH.js"];
+const PRECACHE = ["/al-bayan/","/al-bayan/index.html","/al-bayan/manifest.webmanifest","/al-bayan/icon.svg","/al-bayan/icon-192.png","/al-bayan/icon-512.png","/al-bayan/icon-maskable-512.png","/al-bayan/apple-touch-icon.png","/al-bayan/assets/index-D2Yy1nPk.css","/al-bayan/assets/index-Cle5R8iE.js"];
 const FONT_CSS = "https://fonts.googleapis.com/css2?family=Amiri+Quran&family=Amiri:ital,wght@0,400;0,700;1,400&family=Cormorant+Garamond:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Scheherazade+New:wght@400;700&display=swap";
 const SHELL = `albayan-shell-${VERSION}`;
 const RUNTIME = 'albayan-runtime-v1';
